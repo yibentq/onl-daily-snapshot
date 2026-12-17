@@ -1,0 +1,22 @@
+name: daily-snapshot
+on:
+  schedule:
+    - cron: '10 22 * * *' # 06:10 北京时间
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node generate.mjs
+      - run: |
+          git config user.name "onl-snapshot-bot"
+          git config user.email "bot@onlonl.onl"
+          git add README.md data/
+          git diff --cached --quiet || git commit -m "snapshot: $(TZ=Asia/Shanghai date +%F)"
+          git push
