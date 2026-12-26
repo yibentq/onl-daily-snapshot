@@ -2,37 +2,37 @@
 
 > 每日自动更新的精选快照，数据来自 [ONL](https://onlonl.onl/prices)（AI API 中转站模型价格比价与在线状态索引，
 > 收录数千家）与 [IWI 福利](https://i-w-i.com)（现在能领的免费 API 额度）。
-> 本仓库只发精选汇总，不含全量报价。最近生成：2026/12/25 10:27:41（北京时间）。
+> 本仓库只发精选汇总，不含全量报价。最近生成：2026/12/26 10:14:33（北京时间）。
 > AI 助手可直接用 MCP 查价：`claude mcp add --transport http onl https://onlonl.onl/mcp`，说明见 https://onlonl.onl/md/mcp.md
 
 ## 热门模型最低价精选
 
-> ONL（https://onlonl.onl/prices）AI API 中转站模型价格比价与在线状态索引。收录中转站 5554 家（在线 3214 家）、模型 23878 个、有效报价 589625 条。
-> 本页为精选汇总（热门模型各取最低价一行），生成于 2026/12/25 10:28:07（北京时间）。全部模型与商家报价见 https://onlonl.onl/prices ，按模型搜索见 https://onlonl.onl/md/search.md?q=gpt-5
+> ONL（https://onlonl.onl/prices）AI API 中转站模型价格比价与在线状态索引。收录中转站 5554 家（在线 3204 家）、模型 24083 个、有效报价 591049 条。
+> 本页为精选汇总（热门模型各取最低价一行），生成于 2026/12/26 10:14:53（北京时间）。全部模型与商家报价见 https://onlonl.onl/prices ，按模型搜索见 https://onlonl.onl/md/search.md?q=gpt-5
 
 | 模型 | 家族 | 最低输入 $/1M | 对应输出 $/1M | 官方输入 $/1M | 报价商家数 | 最低价商家 | 详情 |
 |---|---|---|---|---|---|---|---|
-| [gpt-5.5-openai-compact](https://onlonl.onl/prices/model/gpt-5.5-openai-compact-1jlnxhm) | OpenAI | $0.0179 | $0.1076 | — | 150 | codeapi.bolefx.xyz | [Markdown](https://onlonl.onl/md/model/gpt-5.5-openai-compact-1jlnxhm.md) |
-| [gpt-5-minimal](https://onlonl.onl/prices/model/gpt-5-minimal-1he1pfu) | OpenAI | $0.0374 | $0.2990 | — | 58 | api.apilio.ai | [Markdown](https://onlonl.onl/md/model/gpt-5-minimal-1he1pfu.md) |
-| [gpt-4o-audio-preview](https://onlonl.onl/prices/model/gpt-4o-audio-preview-1czprii) | OpenAI | $0.00187 | $0.0600 | — | 132 | geekai.co | [Markdown](https://onlonl.onl/md/model/gpt-4o-audio-preview-1czprii.md) |
-| [gpt-4o-mini-transcribe](https://onlonl.onl/prices/model/gpt-4o-mini-transcribe-4gx7xo) | OpenAI | $0.0934 | $0.3738 | $1.25 | 90 | agent.aigc369.com | [Markdown](https://onlonl.onl/md/model/gpt-4o-mini-transcribe-4gx7xo.md) |
+| [gpt-5.5-openai-compact](https://onlonl.onl/prices/model/gpt-5.5-openai-compact-1jlnxhm) | OpenAI | $0.0179 | $0.1076 | — | 153 | codeapi.bolefx.xyz | [Markdown](https://onlonl.onl/md/model/gpt-5.5-openai-compact-1jlnxhm.md) |
+| [gpt-5-minimal](https://onlonl.onl/prices/model/gpt-5-minimal-1he1pfu) | OpenAI | $0.0374 | $0.2990 | — | 56 | apilio.ai | [Markdown](https://onlonl.onl/md/model/gpt-5-minimal-1he1pfu.md) |
+| [gpt-4o-audio-preview](https://onlonl.onl/prices/model/gpt-4o-audio-preview-1czprii) | OpenAI | $0.00187 | $0.0600 | — | 134 | geekai.co | [Markdown](https://onlonl.onl/md/model/gpt-4o-audio-preview-1czprii.md) |
+| [gpt-4o-mini-transcribe](https://onlonl.onl/prices/model/gpt-4o-mini-transcribe-4gx7xo) | OpenAI | $0.0934 | $0.3738 | $1.25 | 88 | agent.aigc369.com | [Markdown](https://onlonl.onl/md/model/gpt-4o-mini-transcribe-4gx7xo.md) |
 | [o3-deep-research-2025-06-26](https://onlonl.onl/prices/model/o3-deep-research-2025-06-26-17467pi) | OpenAI | $0.7176 | $2.87 | $9.00 | 51 | go.sbgpt.site | [Markdown](https://onlonl.onl/md/model/o3-deep-research-2025-06-26-17467pi.md) |
 | [o4-mini-all](https://onlonl.onl/prices/model/o4-mini-all-1ho6tlc) | OpenAI | $0.0308 | $0.1233 | — | 36 | api.openai-next.com | [Markdown](https://onlonl.onl/md/model/o4-mini-all-1ho6tlc.md) |
-| [claude-sonnet-4-20250514-thinking](https://onlonl.onl/prices/model/claude-sonnet-4-20250514-thinking-ipcwgx) | Claude | $0.0251 | $0.1254 | — | 84 | api.eido.top | [Markdown](https://onlonl.onl/md/model/claude-sonnet-4-20250514-thinking-ipcwgx.md) |
-| [claude-opus-4.6](https://onlonl.onl/prices/model/claude-opus-4.6-6bfqo8) | Claude | $0.0374 | $0.1869 | — | 102 | api.yinziapi.top | [Markdown](https://onlonl.onl/md/model/claude-opus-4.6-6bfqo8.md) |
+| [claude-sonnet-4-20250514-thinking](https://onlonl.onl/prices/model/claude-sonnet-4-20250514-thinking-ipcwgx) | Claude | $0.0251 | $0.1254 | — | 86 | api.eido.top | [Markdown](https://onlonl.onl/md/model/claude-sonnet-4-20250514-thinking-ipcwgx.md) |
+| [claude-opus-4.6](https://onlonl.onl/prices/model/claude-opus-4.6-6bfqo8) | Claude | $0.0374 | $0.1869 | — | 101 | foxrouter.org | [Markdown](https://onlonl.onl/md/model/claude-opus-4.6-6bfqo8.md) |
 | [claude-haiku-4-5-thinking](https://onlonl.onl/prices/model/claude-haiku-4-5-thinking-e8v7q6) | Claude | $0.0179 | $0.0897 | $1.00 | 27 | api.wenle.ai | [Markdown](https://onlonl.onl/md/model/claude-haiku-4-5-thinking-e8v7q6.md) |
-| [claude-3-7-sonnet-20250219-thinking](https://onlonl.onl/prices/model/claude-3-7-sonnet-20250219-thinking-11152ze) | Claude | $0.0251 | $0.1254 | — | 66 | api.eido.top | [Markdown](https://onlonl.onl/md/model/claude-3-7-sonnet-20250219-thinking-11152ze.md) |
+| [claude-3-7-sonnet-20250219-thinking](https://onlonl.onl/prices/model/claude-3-7-sonnet-20250219-thinking-11152ze) | Claude | $0.0251 | $0.1254 | — | 68 | api.eido.top | [Markdown](https://onlonl.onl/md/model/claude-3-7-sonnet-20250219-thinking-11152ze.md) |
 | [gemini-2.5-pro-thinking](https://onlonl.onl/prices/model/gemini-2.5-pro-thinking-1e12f61) | Gemini | $0.0104 | $0.0836 | — | 59 | api.eido.top | [Markdown](https://onlonl.onl/md/model/gemini-2.5-pro-thinking-1e12f61.md) |
-| [gemini-2.5-flash-image](https://onlonl.onl/prices/model/gemini-2.5-flash-image-1ce8sej) | Gemini | $0.00112 | $0.00937 | — | 272 | geekai.co | [Markdown](https://onlonl.onl/md/model/gemini-2.5-flash-image-1ce8sej.md) |
-| [deepseek-v3.1](https://onlonl.onl/prices/model/deepseek-v3.1-1ra07wo) | DeepSeek | $0.00777 | $0.0188 | — | 94 | bullmodel.com | [Markdown](https://onlonl.onl/md/model/deepseek-v3.1-1ra07wo.md) |
+| [gemini-2.5-flash-image](https://onlonl.onl/prices/model/gemini-2.5-flash-image-1ce8sej) | Gemini | $0.00112 | $0.00937 | — | 273 | geekai.co | [Markdown](https://onlonl.onl/md/model/gemini-2.5-flash-image-1ce8sej.md) |
+| [deepseek-v3.1](https://onlonl.onl/prices/model/deepseek-v3.1-1ra07wo) | DeepSeek | $0.00776 | $0.0188 | — | 94 | bullmodel.com | [Markdown](https://onlonl.onl/md/model/deepseek-v3.1-1ra07wo.md) |
 | [deepseek-r1-0528](https://onlonl.onl/prices/model/deepseek-r1-0528-1cbmlbn) | DeepSeek | $0.0112 | $0.0188 | — | 68 | api.openai-next.com | [Markdown](https://onlonl.onl/md/model/deepseek-r1-0528-1cbmlbn.md) |
 | [qwen3-max](https://onlonl.onl/prices/model/qwen3-max-1gd5uw) | Qwen | $0.0515 | $0.0535 | $0.8696 | 88 | yunshuaiapi.com | [Markdown](https://onlonl.onl/md/model/qwen3-max-1gd5uw.md) |
 | [qwen3-coder-plus](https://onlonl.onl/prices/model/qwen3-coder-plus-1l25ng6) | Qwen | $0.0334 | $0.1337 | $0.5740 | 65 | api.eido.top | [Markdown](https://onlonl.onl/md/model/qwen3-coder-plus-1l25ng6.md) |
-| [glm-4-airx](https://onlonl.onl/prices/model/glm-4-airx-13wllob) | GLM | $0.00800 | $0.00800 | — | 55 | geekai.co | [Markdown](https://onlonl.onl/md/model/glm-4-airx-13wllob.md) |
+| [glm-4-airx](https://onlonl.onl/prices/model/glm-4-airx-13wllob) | GLM | $0.00800 | $0.00800 | — | 54 | geekai.co | [Markdown](https://onlonl.onl/md/model/glm-4-airx-13wllob.md) |
 | [kimi-k2.8-preview](https://onlonl.onl/prices/model/kimi-k2.8-preview-1b3qv9c) | Kimi | $0.00520 | $0.0216 | $0 | 93 | geekai.co | [Markdown](https://onlonl.onl/md/model/kimi-k2.8-preview-1b3qv9c.md) |
-| [grok-4.20-0309-non-reasoning](https://onlonl.onl/prices/model/grok-4.20-0309-non-reasoning-1jm9zq1) | Grok | $0.0187 | $0.000449 | $1.25 | 170 | go.mkapi.top | [Markdown](https://onlonl.onl/md/model/grok-4.20-0309-non-reasoning-1jm9zq1.md) |
+| [grok-4.20-0309-non-reasoning](https://onlonl.onl/prices/model/grok-4.20-0309-non-reasoning-1jm9zq1) | Grok | $0.0187 | $0.000449 | $1.25 | 164 | go.mkapi.top | [Markdown](https://onlonl.onl/md/model/grok-4.20-0309-non-reasoning-1jm9zq1.md) |
 | [MiniMax-M2.1-highspeed](https://onlonl.onl/prices/model/minimax-m2.1-highspeed-m7cnqj) | MiniMax | $0.0112 | $0.0449 | — | 32 | newapi.prorisehub.com | [Markdown](https://onlonl.onl/md/model/minimax-m2.1-highspeed-m7cnqj.md) |
-| [doubao-seed-2-0-pro-260215](https://onlonl.onl/prices/model/doubao-seed-2-0-pro-260215-ayjss6) | Doubao | $0.0239 | $0.1196 | $0.4750 | 151 | api.ourzhishi.top | [Markdown](https://onlonl.onl/md/model/doubao-seed-2-0-pro-260215-ayjss6.md) |
+| [doubao-seed-2-1-turbo-260628](https://onlonl.onl/prices/model/doubao-seed-2-1-turbo-260628-17nlcay) | Doubao | $0.0224 | $0.1121 | $0.4453 | 152 | apius.tu-zi.com | [Markdown](https://onlonl.onl/md/model/doubao-seed-2-1-turbo-260628-17nlcay.md) |
 | [llama-4-scout](https://onlonl.onl/prices/model/llama-4-scout-1sp59mw) | Llama | $0.00120 | $0.00360 | — | 12 | geekai.co | [Markdown](https://onlonl.onl/md/model/llama-4-scout-1sp59mw.md) |
 | [mistral-large-latest](https://onlonl.onl/prices/model/mistral-large-latest-enejfr) | Mistral | $0.0150 | $0.0450 | $0.7000 | 25 | geekai.co | [Markdown](https://onlonl.onl/md/model/mistral-large-latest-enejfr.md) |
 
@@ -44,7 +44,7 @@
 
 ## 新模型情报
 
-> 网页版 https://onlonl.onl/prices/new-models · 生成于 2026/12/25 10:28:01（北京时间）
+> 网页版 https://onlonl.onl/prices/new-models · 生成于 2026/12/26 10:14:46（北京时间）
 
 ## DeepSeek V4.1 Flash 1214 无审查版（DeepSeek，2026-12-18 发布）
 
@@ -52,15 +52,15 @@
 
 注意：「官方」为 DeepSeek V4.1 Flash 高峰时段参考价 $0.30 / $1.20；XiuAI 公开报价 $0.09 / $0.36（缓存读 $0.0018），为参考价 30%。无审查版减少拒答，不等于更聪明，先小额实测再充值。
 
-官方价：输入 $0.3000 / 输出 $1.20 每百万 token · 已收录 31 家中转报价 · 最近采集 12/25 08:35（北京时间）
+官方价：输入 $0.3000 / 输出 $1.20 每百万 token · 已收录 30 家中转报价 · 最近采集 12/26 08:42（北京时间）
 
 | 商家（输入价最低 5 家） | 输入 $/1M | 输出 $/1M | 输入相对官方 |
 |---|---|---|---|
 | [sharellm.net](https://onlonl.onl/prices/providers/sharellm.net) | $0.0215 | $0.0861 | 7% |
 | [getoken.dev](https://onlonl.onl/prices/providers/getoken.dev) | $0.0224 | $0.0897 | 7% |
 | [site.whyapi.top](https://onlonl.onl/prices/providers/site.whyapi.top) | $0.0332 | $0.0996 | 11% |
-| [kiosapi.com](https://onlonl.onl/prices/providers/kiosapi.com) | $0.0374 | $0.1121 | 12% |
 | [ai.j1ao.vip](https://onlonl.onl/prices/providers/ai.j1ao.vip) | $0.0389 | $0.1555 | 13% |
+| [api.ikhdev.xyz](https://onlonl.onl/prices/providers/ikhdev.xyz) | $0.1000 | $0.3600 | 33% |
 
 免费入口：[同系列免费试用：DeepSeek V4 Pro（NVIDIA NIM，免绑卡）](https://i-w-i.com/welfare/veridrop-nvidia-deepseek.html)
 
@@ -68,17 +68,17 @@
 
 OpenAI 最新旗舰，原生音视频理解 + 24 小时持续任务模式，编程与长程 Agent 为主。
 
-官方价：输入 $8.00 / 输出 $40.00 每百万 token · 已收录 2181 家中转报价 · 最近采集 12/25 09:46（北京时间）
+官方价：输入 $8.00 / 输出 $40.00 每百万 token · 已收录 2186 家中转报价 · 最近采集 12/26 10:02（北京时间）
 
 | 商家（输入价最低 5 家） | 输入 $/1M | 输出 $/1M | 输入相对官方 |
 |---|---|---|---|
 | [api.star-mc.top](https://onlonl.onl/prices/providers/api.star-mc.top) | $0.000008 | $0.000040 | 1% |
-| [api.cocoapi.top](https://onlonl.onl/prices/providers/api.cocoapi.top) | $0.000015 | $0.000015 | 1% |
 | [api.cocoapi.top](https://onlonl.onl/prices/providers/cocoapi.top) | $0.000015 | $0.000015 | 1% |
+| [api.cocoapi.top](https://onlonl.onl/prices/providers/api.cocoapi.top) | $0.000015 | $0.000015 | 1% |
 | [lingdongapi.com](https://onlonl.onl/prices/providers/lingdongapi.com) | $0.000128 | $0.000256 | 1% |
 | [api520.pro](https://onlonl.onl/prices/providers/api520.pro) | $0.00175 | $0.00874 | 1% |
 
-合作商家报价（合作展示，真实名次）：XiuAI 输入 $0.5651（全站第 1282/2181）；novaapi.ai 输入 $1.20（全站第 1590/2181）；SU8 输入 $8.00（全站第 2056/2181）
+合作商家报价（合作展示，真实名次）：XiuAI 输入 $0.5651（全站第 1281/2186）；novaapi.ai 输入 $1.20（全站第 1590/2186）；SU8 输入 $8.00（全站第 2060/2186）
 
 免费入口：[免费领：Experiential Labs 促销免费层（gpt-6.3-astra:free）](https://i-w-i.com/welfare/experiential-labs.html)
 
@@ -86,17 +86,17 @@ OpenAI 最新旗舰，原生音视频理解 + 24 小时持续任务模式，编�
 
 1214 新版：1M 上下文，电脑操作与并行工具调用增强，MIT 开源权重，官方价不变。
 
-官方价：输入 $0.1500 / 输出 $0.6000 每百万 token · 已收录 1659 家中转报价 · 最近采集 12/25 09:46（北京时间）
+官方价：输入 $0.1500 / 输出 $0.6000 每百万 token · 已收录 1663 家中转报价 · 最近采集 12/26 10:02（北京时间）
 
 | 商家（输入价最低 5 家） | 输入 $/1M | 输出 $/1M | 输入相对官方 |
 |---|---|---|---|
 | [52mxw.com](https://onlonl.onl/prices/providers/52mxw.com) | $0.000000 | $0.000000 | 1% |
 | [ai.hebox.net](https://onlonl.onl/prices/providers/ai.hebox.net) | $0.000002 | $0.000006 | 1% |
 | [api.star-mc.top](https://onlonl.onl/prices/providers/api.star-mc.top) | $0.000002 | $0.000008 | 1% |
+| [token.branchink.com](https://onlonl.onl/prices/providers/token.branchink.com) | $0.000003 | $0.000011 | 1% |
 | [ai.byxl.cn](https://onlonl.onl/prices/providers/ai.byxl.cn) | $0.000015 | $0.000015 | 1% |
-| [api.cocoapi.top](https://onlonl.onl/prices/providers/cocoapi.top) | $0.000015 | $0.000015 | 1% |
 
-合作商家报价（合作展示，真实名次）：SU8 输入 $0.1500（全站第 1131/1659）
+合作商家报价（合作展示，真实名次）：SU8 输入 $0.1500（全站第 1135/1663）
 
 免费入口：[同系列免费试用：DeepSeek V4 Pro（NVIDIA NIM，免绑卡）](https://i-w-i.com/welfare/veridrop-nvidia-deepseek.html)
 
@@ -116,7 +116,7 @@ OpenAI 最新旗舰，原生音视频理解 + 24 小时持续任务模式，编�
 
 ## 现在能领的免费 API 额度（IWI）
 
-> IWI 福利（https://i-w-i.com）只推现在能领的 AI 公益福利与免费 API 额度，共 32 条，每条有独立详情页写清领取步骤、有效期与注意事项。生成于 2026/12/25 05:50:01（北京时间）。
+> IWI 福利（https://i-w-i.com）只推现在能领的 AI 公益福利与免费 API 额度，共 32 条，每条有独立详情页写清领取步骤、有效期与注意事项。生成于 2026/12/26 05:50:02（北京时间）。
 
 | 福利 | 提供方 | 模型家族 | 可信度 | 有效期 | 详情 |
 |---|---|---|---|---|---|
